@@ -45,3 +45,6 @@
 
 ## ssh into the machine. 
 `` ssh -i devenv-key.pem ec2-user@18.205.152.37`` 
+
+## Terminating the instance
+`` aws ec2 terminate-instances --instance-ids i-0f6da5de5b1c91eb7 `` 
